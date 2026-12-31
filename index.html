@@ -248,7 +248,7 @@ dialog .ph{width:100%;height:min(76svh,62rem)}dialog .ph.pic{background:none;box
 /* opening + the kinetic footer: the word, stacked */
 #home .hero{container-type:inline-size;justify-content:flex-end!important;margin-top:clamp(1.75rem,4svh,3.5rem);padding-bottom:clamp(2.2rem,7svh,5rem)}
 #home h1{font-size:min(calc(100cqw/var(--k)),38svh);letter-spacing:-.06em;line-height:.86;white-space:nowrap;margin-left:-.035em}h1 .a{display:inline-block;clip-path:inset(-.2em -.1em 0 -.1em)}h1 .a i{display:inline-block;font-style:normal}h1 .b{margin-left:.03em}
-.hr{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-top:clamp(1.6rem,3.6svh,2.6rem)}#home .hr p.l{text-wrap:pretty;margin:0;max-width:31rem}.hr .btn{flex:none}
+.hr{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:clamp(1.1rem,2.4svh,1.6rem);margin-top:clamp(1.6rem,3.6svh,2.6rem)}#home .hr p.l{text-wrap:pretty;margin:0;max-width:31rem}.hr .btn{flex:none}
 .kw{position:absolute;left:0;top:0;font-stretch:125%;font-weight:600;letter-spacing:-.06em;line-height:1;white-space:nowrap;transform-origin:0 0;user-select:none}
 #ld{display:none}.js.ld #ld{display:block;position:fixed;inset:0;z-index:50;cursor:pointer;overflow:hidden}#ld .bg{position:absolute;inset:0;background:var(--base)}#ld .bx{position:absolute;color:var(--text)}
 #ld .ct{position:absolute;right:clamp(1.2rem,4vw,4rem);bottom:clamp(1rem,2.6vw,2rem);font:900 clamp(4.6rem,11vw,9.5rem)/.8 "Doto",monospace;letter-spacing:-.06em;color:var(--green)}
@@ -256,7 +256,7 @@ dialog .ph{width:100%;height:min(76svh,62rem)}dialog .ph.pic{background:none;box
 .js.ld body{overflow:hidden}.js.ld h1 .b{visibility:hidden}.js.ld .bar,.js.ld .hr,.js.ld .now{opacity:0}.js.ld h1 .a i{transform:translateY(115%)}
 .bar,.hr,.now{transition:opacity .7s .1s,box-shadow .25s}h1 .a i{transition:transform .9s cubic-bezier(.16,1,.3,1)}.js.ld .s.on>*,.op .s.on>*{animation:none}
 .kf{position:relative;height:clamp(17rem,58svh,34rem);margin-top:clamp(4rem,9vw,7rem);overflow:hidden;color:var(--text)}
-@media(max-width:860px){#home h1{white-space:normal;font-size:min(calc(100cqw/var(--k2)),30svh)}h1 .b{margin-left:0}h1 .a,h1 .b{display:block;width:max-content}.hr{flex-direction:column;align-items:flex-start}.kf{height:44svh}#ld .lg div:not(:last-child){display:none}}
+@media(max-width:860px){#home h1{white-space:normal;font-size:min(calc(100cqw/var(--k2)),30svh)}h1 .b{margin-left:0}h1 .a,h1 .b{display:block;width:max-content}.kf{height:44svh}#ld .lg div:not(:last-child){display:none}}
 /* hanging badges */
 #team{display:block;padding-bottom:0;overflow:hidden;overflow:clip}
 #team .hw{position:sticky;top:42svh;z-index:2;pointer-events:none;height:0;text-align:center}#team .hw .hd{margin:0 auto;width:min(19rem,24vw)}#team .hw h2{font-size:clamp(1.7rem,2.7vw,2.7rem)}
